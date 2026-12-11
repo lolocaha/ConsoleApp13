@@ -1,4 +1,4 @@
-# ______ Александр ИТ-10 Лабораторная №6
+# Дубовских Александр ИТ-10 Лабораторная №6
 
 # Задание 1
 
@@ -14,7 +14,8 @@
 
 ### Тестирование
 
-![Результат задачи 1.1](screens/1_1.png)
+<img width="239" height="120" alt="изображение" src="https://github.com/user-attachments/assets/5daf1922-9212-4cb6-aab4-f9161b1a48bd" />
+
 
 ## Задача 2
 
@@ -28,7 +29,8 @@
 
 ### Тестирование
 
-![Результат задачи 1.2](screens/1_2.png)
+<img width="351" height="205" alt="изображение" src="https://github.com/user-attachments/assets/75bed7be-ddeb-43ee-b084-0867de505c77" />
+
 
 # Задание 2
 
@@ -44,7 +46,8 @@
 
 ### Тестирование
 
-![Результат задачи 2.1](screens/2_1.png)
+<img width="186" height="43" alt="изображение" src="https://github.com/user-attachments/assets/192b1389-df5a-4ff8-8e25-fe60bf141b1f" />
+
 
 ## Задача 2
 
@@ -58,7 +61,9 @@
 
 ### Тестирование
 
-![Результат задачи 2.2](screens/2_2.png)
+
+<img width="247" height="134" alt="изображение" src="https://github.com/user-attachments/assets/db23601d-91a9-465c-8a29-7ef8a35c6730" />
+
 
 # Задание 3
 
@@ -74,7 +79,8 @@
 
 ### Тестирование
 
-![Результат задачи 3.1](screens/3_1.png)
+<img width="326" height="24" alt="изображение" src="https://github.com/user-attachments/assets/038de4c8-3021-4659-823e-1f474bcf7a83" />
+
 
 ## Задача 2
 
@@ -88,7 +94,8 @@
 
 ### Тестирование
 
-![Результат задачи 3.2](screens/3_2.png)
+<img width="155" height="101" alt="изображение" src="https://github.com/user-attachments/assets/377a3639-803a-44a5-ab92-d53439b0b72e" />
+
 
 # Задание 4
 
@@ -111,7 +118,7 @@
 
 ### Тестирование
 
-![Результат задачи 4.1](screens/4_1.png)
+<img width="200" height="62" alt="изображение" src="https://github.com/user-attachments/assets/80f753ea-5623-4813-b70b-a484ab7d3a9d" />
 
 ## Задача 2
 
@@ -128,8 +135,8 @@
 Интерфейс IMeowable объявляет метод meow(). Его реализуют Cat и Robot. Метод Cat.MeowAll вызывает meow() у каждого объекта набора.
 
 ### Тестирование
+<img width="227" height="80" alt="изображение" src="https://github.com/user-attachments/assets/7fb95b76-5feb-48c5-8159-f19b424acc6e" />
 
-![Результат задачи 4.2](screens/4_2.png)
 
 ## Задача 3
 
@@ -143,7 +150,8 @@
 
 ### Тестирование
 
-![Результат задачи 4.3](screens/4_3.png)
+<img width="177" height="121" alt="изображение" src="https://github.com/user-attachments/assets/0b049949-f71e-4cfe-bdd7-b27a93064144" />
+
 
 # Задание 5
 
@@ -175,7 +183,7 @@
 
 ### Тестирование
 
-![Результат задачи 5.1](screens/5_1.png)
+<img width="317" height="252" alt="изображение" src="https://github.com/user-attachments/assets/446a8c46-2ec6-44eb-a01b-b83bf4a87569" />
 
 ## Задача 2
 
@@ -189,7 +197,8 @@
 
 ### Тестирование
 
-![Результат задачи 5.2](screens/5_2.png)
+<img width="198" height="23" alt="изображение" src="https://github.com/user-attachments/assets/7ba9ae94-824d-4d4e-b269-ae9c55d19f08" />
+
 
 ## Задача 3
 
@@ -202,8 +211,8 @@
 Класс реализует ICloneable. Clone возвращает новый объект с теми же значениями.
 
 ### Тестирование
+<img width="423" height="25" alt="изображение" src="https://github.com/user-attachments/assets/cc5914e4-1d87-4cfa-8791-ef44ef45b450" />
 
-![Результат задачи 5.3](screens/5_3.png)
 
 ## Задача 4
 
@@ -216,5 +225,5 @@
 Интерфейс GetNum объявляет FlNum, SetDel, SetZnam. Класс CachedDrobas запоминает вещественное значение и пересчитывает его, только если числитель или знаменатель изменились.
 
 ### Тестирование
+<img width="245" height="157" alt="изображение" src="https://github.com/user-attachments/assets/21520e56-5b2e-4124-984b-ad199872d989" />
 
-![Результат задачи 5.4](screens/5_4.png)
