@@ -1,0 +1,303 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>ConsoleApp13</name>
+    </assembly>
+    <members>
+        <member name="T:Book">
+            <summary>Книга.</summary>
+        </member>
+        <member name="P:Book.Title">
+            <summary>Название.</summary>
+        </member>
+        <member name="P:Book.Author">
+            <summary>Автор.</summary>
+        </member>
+        <member name="P:Book.Year">
+            <summary>Год издания.</summary>
+        </member>
+        <member name="T:Calc">
+            <summary>Калькулятор на делегатах.</summary>
+        </member>
+        <member name="T:Calc.MathOperation">
+            <summary>Операция над двумя целыми числами.</summary>
+            <param name="x">Первый аргумент.</param>
+            <param name="y">Второй аргумент.</param>
+        </member>
+        <member name="M:Calc.Plus(System.Int32,System.Int32)">
+            <summary>Сложение.</summary>
+            <param name="x">Первый аргумент.</param>
+            <param name="y">Второй аргумент.</param>
+            <returns>Результат: сложение.</returns>
+        </member>
+        <member name="M:Calc.Minus(System.Int32,System.Int32)">
+            <summary>Вычитание.</summary>
+            <param name="x">Первый аргумент.</param>
+            <param name="y">Второй аргумент.</param>
+            <returns>Результат: вычитание.</returns>
+        </member>
+        <member name="M:Calc.Proiz(System.Int32,System.Int32)">
+            <summary>Умножение.</summary>
+            <param name="x">Первый аргумент.</param>
+            <param name="y">Второй аргумент.</param>
+            <returns>Результат: умножение.</returns>
+        </member>
+        <member name="M:Calc.Calculate(System.Int32,System.Int32,Calc.MathOperation)">
+            <summary>Выполняет переданную операцию.</summary>
+            <param name="a">Первое значение.</param>
+            <param name="b">Второе значение.</param>
+            <param name="op">Операция.</param>
+            <returns>Результат: выполняет переданную операцию.</returns>
+        </member>
+        <member name="T:IMeowable">
+            <summary>Объект, способный мяукать.</summary>
+        </member>
+        <member name="M:IMeowable.meow">
+            <summary>Мяукнуть один раз.</summary>
+        </member>
+        <member name="T:Cat">
+            <summary>Кот.</summary>
+        </member>
+        <member name="P:Cat.Name">
+            <summary>Имя кота.</summary>
+        </member>
+        <member name="M:Cat.#ctor(System.String)">
+            <summary>Создаёт кота.</summary>
+            <param name="name">Имя.</param>
+            <exception cref="T:System.ArgumentException">Имя пустое.</exception>
+        </member>
+        <member name="M:Cat.Meow(System.Int32)">
+            <summary>Строит строку из n мяуканий.</summary>
+            <param name="n">Количество «мяу».</param>
+            <returns>Результат: строит строку из n мяуканий.</returns>
+        </member>
+        <member name="M:Cat.meow">
+            <summary>Мяукает один раз, выводя это на экран.</summary>
+        </member>
+        <member name="M:Cat.MeowAll(System.Collections.Generic.IEnumerable{IMeowable})">
+            <summary>Вызывает мяуканье у всех объектов.</summary>
+            <param name="items">Мяукающие объекты.</param>
+        </member>
+        <member name="M:Cat.ToString">
+            <summary>Строка вида «кот: Имя».</summary>
+            <returns>Результат: строка вида «кот: Имя».</returns>
+        </member>
+        <member name="T:Robot">
+            <summary>Другой мяукающий объект (задание 4.2).</summary>
+        </member>
+        <member name="M:Robot.meow">
+            <summary>Электронное мяуканье.</summary>
+        </member>
+        <member name="T:CachedDrobas">
+            <summary>Версия дроби с кэшированием вещественного значения (задание 5.4).</summary>
+        </member>
+        <member name="M:CachedDrobas.#ctor(drobas)">
+            <summary>Оборачивает дробь.</summary>
+            <param name="drob">Исходная дробь.</param>
+        </member>
+        <member name="M:CachedDrobas.FlNum(drobas)">
+            <summary>Пересчитывает значение, только если числитель или знаменатель другие.</summary>
+            <param name="a">Дробь.</param>
+            <returns>Вещественное значение.</returns>
+        </member>
+        <member name="M:CachedDrobas.SetDel(System.Int32)">
+            <summary>Устанавливает числитель исходной дроби.</summary>
+            <param name="val">Числитель.</param>
+        </member>
+        <member name="M:CachedDrobas.SetZnam(System.Int32)">
+            <summary>Устанавливает знаменатель исходной дроби.</summary>
+            <param name="val">Знаменатель.</param>
+        </member>
+        <member name="T:MeowCounter">
+            <summary>Считает мяуканья, не изменяя кота (задание 4.3).</summary>
+        </member>
+        <member name="P:MeowCounter.Count">
+            <summary>Количество мяуканий.</summary>
+        </member>
+        <member name="M:MeowCounter.#ctor(IMeowable)">
+            <summary>Создаёт счётчик.</summary>
+            <param name="target">Мяукающий объект.</param>
+        </member>
+        <member name="M:MeowCounter.meow">
+            <summary>Увеличивает счётчик и передаёт вызов объекту.</summary>
+        </member>
+        <member name="T:GetNum">
+            <summary>Вещественное значение и установка частей дроби.</summary>
+        </member>
+        <member name="M:GetNum.FlNum(drobas)">
+            <summary>Вещественное значение дроби.</summary>
+            <param name="a">Первое значение.</param>
+            <returns>Результат: вещественное значение дроби.</returns>
+        </member>
+        <member name="M:GetNum.SetDel(System.Int32)">
+            <summary>Устанавливает числитель.</summary>
+            <param name="val">Новое значение.</param>
+        </member>
+        <member name="M:GetNum.SetZnam(System.Int32)">
+            <summary>Устанавливает знаменатель.</summary>
+            <param name="val">Новое значение.</param>
+        </member>
+        <member name="T:drobas">
+            <summary>Дробь.</summary>
+        </member>
+        <member name="P:drobas.Del">
+            <summary>Числитель.</summary>
+        </member>
+        <member name="P:drobas.Znam">
+            <summary>Знаменатель, не равен 0.</summary>
+        </member>
+        <member name="M:drobas.#ctor(System.Int32,System.Int32)">
+            <summary>Создаёт дробь, минус переносится в числитель.</summary>
+            <param name="del">Числитель.</param>
+            <param name="znam">Знаменатель.</param>
+        </member>
+        <member name="M:drobas.op_Addition(drobas,drobas)">
+            <summary>Сложение с созданием новой дроби.</summary>
+            <param name="a">Первое значение.</param>
+            <param name="b">Второе значение.</param>
+            <returns>Результат: сложение с созданием новой дроби.</returns>
+        </member>
+        <member name="M:drobas.op_Addition(drobas,System.Int32)">
+            <summary>Сложение с созданием новой дроби.</summary>
+            <param name="a">Первое значение.</param>
+            <param name="b">Второе значение.</param>
+            <returns>Результат: сложение с созданием новой дроби.</returns>
+        </member>
+        <member name="M:drobas.op_Addition(System.Int32,drobas)">
+            <summary>Сложение с созданием новой дроби.</summary>
+            <param name="b">Второе значение.</param>
+            <param name="a">Первое значение.</param>
+            <returns>Результат: сложение с созданием новой дроби.</returns>
+        </member>
+        <member name="M:drobas.op_Subtraction(drobas,drobas)">
+            <summary>Вычитание с созданием новой дроби.</summary>
+            <param name="a">Первое значение.</param>
+            <param name="b">Второе значение.</param>
+            <returns>Результат: вычитание с созданием новой дроби.</returns>
+        </member>
+        <member name="M:drobas.op_Subtraction(System.Int32,drobas)">
+            <summary>Вычитание с созданием новой дроби.</summary>
+            <param name="b">Второе значение.</param>
+            <param name="a">Первое значение.</param>
+            <returns>Результат: вычитание с созданием новой дроби.</returns>
+        </member>
+        <member name="M:drobas.op_Subtraction(drobas,System.Int32)">
+            <summary>Вычитание с созданием новой дроби.</summary>
+            <param name="a">Первое значение.</param>
+            <param name="b">Второе значение.</param>
+            <returns>Результат: вычитание с созданием новой дроби.</returns>
+        </member>
+        <member name="M:drobas.op_Multiply(drobas,drobas)">
+            <summary>Умножение с созданием новой дроби.</summary>
+            <param name="a">Первое значение.</param>
+            <param name="b">Второе значение.</param>
+            <returns>Результат: умножение с созданием новой дроби.</returns>
+        </member>
+        <member name="M:drobas.op_Multiply(drobas,System.Int32)">
+            <summary>Умножение с созданием новой дроби.</summary>
+            <param name="a">Первое значение.</param>
+            <param name="b">Второе значение.</param>
+            <returns>Результат: умножение с созданием новой дроби.</returns>
+        </member>
+        <member name="M:drobas.op_Multiply(System.Int32,drobas)">
+            <summary>Умножение с созданием новой дроби.</summary>
+            <param name="b">Второе значение.</param>
+            <param name="a">Первое значение.</param>
+            <returns>Результат: умножение с созданием новой дроби.</returns>
+        </member>
+        <member name="M:drobas.op_Division(drobas,drobas)">
+            <summary>Деление с созданием новой дроби.</summary>
+            <param name="a">Первое значение.</param>
+            <param name="b">Второе значение.</param>
+            <returns>Результат: деление с созданием новой дроби.</returns>
+        </member>
+        <member name="M:drobas.op_Division(drobas,System.Int32)">
+            <summary>Деление с созданием новой дроби.</summary>
+            <param name="a">Первое значение.</param>
+            <param name="b">Второе значение.</param>
+            <returns>Результат: деление с созданием новой дроби.</returns>
+        </member>
+        <member name="M:drobas.op_Division(System.Int32,drobas)">
+            <summary>Деление с созданием новой дроби.</summary>
+            <param name="b">Второе значение.</param>
+            <param name="a">Первое значение.</param>
+            <returns>Результат: деление с созданием новой дроби.</returns>
+        </member>
+        <member name="M:drobas.Equals(System.Object)">
+            <summary>Сравнивает числитель и знаменатель.</summary>
+            <param name="obj">Объект для сравнения.</param>
+            <returns>Результат: сравнивает числитель и знаменатель.</returns>
+        </member>
+        <member name="M:drobas.GetHashCode">
+            <summary>Хеш-код, согласованный с Equals.</summary>
+            <returns>Хеш числителя и знаменателя.</returns>
+        </member>
+        <member name="M:drobas.Clone">
+            <summary>Создаёт копию дроби.</summary>
+            <returns>Результат: создаёт копию дроби.</returns>
+        </member>
+        <member name="M:drobas.FlNum(drobas)">
+            <summary>Вещественное значение переданной дроби.</summary>
+            <param name="a">Первое значение.</param>
+            <returns>Результат: вещественное значение переданной дроби.</returns>
+        </member>
+        <member name="M:drobas.SetDel(System.Int32)">
+            <summary>Устанавливает числитель.</summary>
+            <param name="val">Новое значение.</param>
+        </member>
+        <member name="M:drobas.SetZnam(System.Int32)">
+            <summary>Устанавливает знаменатель.</summary>
+            <param name="val">Новое значение.</param>
+        </member>
+        <member name="M:drobas.ToString">
+            <summary>Строка «числитель/знаменатель».</summary>
+            <returns>Результат: строка «числитель/знаменатель».</returns>
+        </member>
+        <member name="T:MetodsBase">
+            <summary>Расширяющие методы.</summary>
+        </member>
+        <member name="M:MetodsBase.IsPalindrome(System.String)">
+            <summary>Проверяет, палиндром ли строка.</summary>
+            <param name="x">Первый аргумент.</param>
+            <returns>Результат: проверяет, палиндром ли строка.</returns>
+        </member>
+        <member name="M:MetodsBase.SumEven(System.Collections.Generic.List{System.Int32})">
+            <summary>Сумма чётных чисел списка.</summary>
+            <param name="l">Список чисел.</param>
+            <returns>Результат: сумма чётных чисел списка.</returns>
+        </member>
+        <member name="T:Program">
+            <summary>Точка входа лабораторной работы №6.</summary>
+        </member>
+        <member name="M:Program.Main">
+            <summary>Запускает все задания по очереди.</summary>
+        </member>
+        <member name="M:Program.ReadInt(System.String,System.Int32,System.Int32)">
+            <summary>Читает целое число, повторяя запрос при ошибке.</summary>
+            <param name="prompt">Приглашение.</param>
+            <param name="min">Минимум.</param>
+            <param name="max">Максимум.</param>
+            <returns>Число из диапазона.</returns>
+        </member>
+        <member name="M:Program.ReadText(System.String)">
+            <summary>Читает непустую строку.</summary>
+            <param name="prompt">Приглашение.</param>
+            <returns>Введённая строка.</returns>
+        </member>
+        <member name="M:Program.Task1">
+            <summary>Калькулятор на делегатах.</summary>
+        </member>
+        <member name="M:Program.Task2">
+            <summary>Расширяющие методы.</summary>
+        </member>
+        <member name="M:Program.Task3">
+            <summary>Анонимные типы.</summary>
+        </member>
+        <member name="M:Program.Task4">
+            <summary>Коты и интерфейс мяуканья.</summary>
+        </member>
+        <member name="M:Program.Task5">
+            <summary>Дроби.</summary>
+        </member>
+    </members>
+</doc>
